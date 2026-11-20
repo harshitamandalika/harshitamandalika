@@ -25,8 +25,8 @@ Hybrid RAG pipeline over 574 PubMed abstracts - RAGAS faithfulness 0.90, answer 
 
 --- 
 
-### 🧬 Clinical Note Summarization - Mistral 7B Fine-tuning
-Fine-tuned Mistral 7B with QLoRA/PEFT on clinical note summarization - ROUGE-L improved from **17.2% → 60.8%** over the few-shot baseline. Reduced trainable parameters by 99.9% (7.2B → 6.8M) via LoRA adapters, enabling training on a single T4 GPU with 4-bit NF4 quantization.  
+### 🧬 Health Query Summarization - Mistral 7B Fine-tuning
+Fine-tuned Mistral 7B with QLoRA/PEFT on health query summarization - ROUGE-L improved from **17.2% → 60.8%** over the few-shot baseline. Reduced trainable parameters by 99.9% (7.2B → 6.8M) via LoRA adapters, enabling training on a single T4 GPU with 4-bit NF4 quantization.  
 `Python` `Mistral 7B` `QLoRA` `PEFT` `HuggingFace` `BERTScore`  
 [🔗 View Project](https://github.com/harshitamandalika/clinical-note-summarization)
 
