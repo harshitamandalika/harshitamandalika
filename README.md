@@ -37,8 +37,6 @@ Estimates lunch calories from glucose readings, meal photos, and health data, wi
 
 ## 🛠️ Tools I use
 
-<img src="https://skillicons.dev/icons?i=py,js,pytorch,sklearn,fastapi,react,docker,git,githubactions,sqlite" alt="Python, JavaScript, PyTorch, scikit-learn, FastAPI, React, Docker, Git, GitHub Actions, SQLite">
-
 | | |
 |---|---|
 | **Languages** | Python, SQL, JavaScript |
